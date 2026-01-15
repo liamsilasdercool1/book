@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Multiplayer Lederbuch & Smartphone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="handy.css"> <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <!-- Username Input Modal -->
+    <div id="username-modal" class="modal">
+        <div class="modal-content">
+            <h2>Willkommen zum Multiplayer-Lederbuch!</h2>
+            <p>Bitte gib deinen Namen ein:</p>
+            <input type="text" id="username-input" placeholder="Dein Name..." maxlength="20" autofocus>
+            <button onclick="submitUsername()">Starten</button>
+        </div>
+    </div>
+
+    <div class="scene" style="display: none;" id="main-content">
+        <div class="book-container">
+            <div class="bookmark"></div>
+            <div class="book">
+                <div class="flip-corner corner-left" onclick="prevPage()"></div>
+                <div class="flip-corner corner-right" onclick="nextPage()"></div>
+                <div class="page left-page">
+                    <div class="cursor-container" id="cursor-left-container"></div>
+                    <textarea id="editor-left" placeholder="Schreibe hier..."></textarea>
+                    <div class="page-number" id="num-left">Seite 1</div>
+                </div>
+                <div class="page right-page">
+                    <div class="cursor-container" id="cursor-right-container"></div>
+                    <textarea id="editor-right" placeholder="...oder hier."></textarea>
+                    <div class="page-number" id="num-right">Seite 2</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="smartphone">
+            <div class="speaker"></div>
+            <div class="screen">
+                <div class="status-bar">
+                    <span id="phone-time">12:00</span>
+                    <div class="status-icons">
+                        <span id="phone-battery">--% 🔋</span>
+                    </div>
+                </div>
+                <div class="chat-header">
+                    <div class="avatar">📖</div>
+                    <div class="header-info">
+                        <strong>IDK</strong>
+                        <span>V2.1</span>
+                    </div>
+                </div>
+                <div id="chat-messages"></div>
+                <div class="input-area">
+                    <input type="text" id="chat-msg" placeholder="Nachricht...">
+                    <button id="send-btn">➤</button>
+                </div>
+            </div>
+            <div class="home-button"></div>
+        </div>
+
+        <div class="controls">
+            <div class="export-import-controls">
+                <button onclick="exportBook()">📥 Export</button>
+                <input type="file" id="import-file" accept=".html,text/html" style="display:none" onchange="importBook()">
+                <button onclick="document.getElementById('import-file').click()">📤 Import</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

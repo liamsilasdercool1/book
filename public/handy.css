@@ -1,0 +1,146 @@
+/* Äußeres Gehäuse */
+.smartphone {
+    width: 280px;
+    height: 560px;
+    background: #1a1a1a;
+    border-radius: 45px;
+    border: 12px solid #333;
+    position: relative;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6), inset 0 0 10px #000;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+/* Lautsprecher oben */
+.speaker {
+    width: 50px;
+    height: 5px;
+    background: #222;
+    border-radius: 10px;
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Der Bildschirm */
+.screen {
+    flex: 1;
+    background: #e5ddd5 url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png'); /* WhatsApp Background */
+    margin: 30px 10px 20px 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Statusleiste */
+.status-bar {
+    background: #075e54;
+    color: white;
+    font-size: 0.7rem;
+    padding: 6px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Chat Kopfzeile */
+.chat-header {
+    background: #075e54;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    background: #eee;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.header-info strong { display: block; font-size: 0.9rem; }
+.header-info span { font-size: 0.7rem; opacity: 0.8; }
+
+/* Nachrichten-Blasen */
+#chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 300px;
+    scroll-behavior: smooth;
+}
+
+.bubble {
+    background: white;
+    padding: 8px 12px;
+    border-radius: 15px 15px 15px 0px;
+    font-size: 0.85rem;
+    max-width: 80%;
+    position: relative;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.2);
+    align-self: flex-start;
+    word-wrap: break-word;
+}
+
+.bubble strong {
+    color: #075e54;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.75rem;
+}
+
+.bubble small {
+    display: none; /* Hide timestamps completely */
+}
+
+/* Eingabe unten */
+.input-area {
+    padding: 10px;
+    background: #f0f0f0;
+    display: flex;
+    gap: 5px;
+}
+
+#chat-msg {
+    flex: 1;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+#send-btn {
+    background: #075e54;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Home Button */
+.home-button {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    margin: 5px auto;
+    cursor: pointer;
+}

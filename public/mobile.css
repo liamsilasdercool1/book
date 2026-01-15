@@ -1,0 +1,564 @@
+/* Mobile & Tablet Responsive Styles - Perfect Display Adaptation */
+
+/* Viewport Meta Tag Support */
+@viewport {
+    width: device-width;
+    zoom: 1.0;
+}
+
+/* Base responsive adjustments */
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Large Desktops (1201px and above) */
+@media (min-width: 1201px) {
+    .scene {
+        padding: 40px;
+        gap: 60px;
+    }
+    
+    .book {
+        width: 900px;
+        height: 580px;
+    }
+    
+    .smartphone {
+        width: 300px;
+        height: 600px;
+    }
+}
+
+/* Standard Desktops (1024px - 1200px) */
+@media (max-width: 1200px) {
+    .scene {
+        padding: 30px;
+        gap: 50px;
+    }
+    
+    .book {
+        width: 850px;
+        height: 550px;
+    }
+    
+    .smartphone {
+        width: 280px;
+        height: 560px;
+    }
+}
+
+/* Small Desktops/Large Tablets (768px - 1023px) */
+@media (max-width: 1023px) {
+    body {
+        padding: 20px;
+    }
+    
+    .scene {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+        align-items: center;
+    }
+    
+    .book {
+        width: 90vw;
+        max-width: 650px;
+        height: 420px;
+        border-width: 12px;
+    }
+    
+    .bookmark {
+        width: 30px;
+        height: 110px;
+        top: -30px;
+        left: 120px;
+    }
+    
+    .page {
+        padding: 30px;
+        max-height: 100%;
+        overflow: hidden;
+    }
+    
+    textarea {
+        font-size: 1.05rem;
+        overflow: hidden;
+        max-height: 100%;
+    }
+    
+    .page-number {
+        font-size: 0.7rem;
+    }
+    
+    .flip-corner {
+        width: 40px;
+        height: 40px;
+        font-size: 1.8rem;
+    }
+    
+    .smartphone {
+        width: 260px;
+        height: 520px;
+        border-width: 10px;
+        border-radius: 40px;
+    }
+    
+    .controls {
+        position: fixed;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(61, 31, 22, 0.95);
+        padding: 12px 20px;
+        border-radius: 22px;
+        flex-direction: row;
+        gap: 15px;
+        width: auto;
+        max-width: 90%;
+        z-index: 100;
+    }
+    
+    .controls button {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+        min-height: 42px;
+    }
+    
+    #chapter-select {
+        min-width: 140px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Tablets (480px - 767px) */
+@media (max-width: 767px) {
+    body {
+        padding: 15px;
+    }
+    
+    .scene {
+        gap: 25px;
+        padding: 15px;
+    }
+    
+    .book {
+        width: 95vw;
+        height: 380px;
+        border-width: 10px;
+        border-radius: 8px;
+    }
+    
+    .bookmark {
+        width: 28px;
+        height: 100px;
+        top: -28px;
+        left: 100px;
+    }
+    
+    .page {
+        padding: 25px 20px;
+        max-height: 100%;
+        overflow: hidden;
+    }
+    
+    textarea {
+        font-size: 1rem;
+        line-height: 1.5;
+        overflow: hidden;
+        max-height: 100%;
+    }
+    
+    .page-number {
+        font-size: 0.65rem;
+    }
+    
+    .flip-corner {
+        width: 35px;
+        height: 35px;
+        font-size: 1.5rem;
+    }
+    
+    .smartphone {
+        width: 240px;
+        height: 480px;
+        border-width: 8px;
+        border-radius: 35px;
+    }
+    
+    .screen {
+        margin: 25px 8px 15px 8px;
+    }
+    
+    .status-bar {
+        font-size: 0.6rem;
+        padding: 4px 10px;
+    }
+    
+    .chat-header {
+        padding: 8px;
+    }
+    
+    .avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+    }
+    
+    .header-info strong {
+        font-size: 0.8rem;
+    }
+    
+    .header-info span {
+        font-size: 0.6rem;
+    }
+    
+    #chat-messages {
+        padding: 8px;
+    }
+    
+    .bubble {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+    }
+    
+    .bubble small {
+        font-size: 0.55rem;
+    }
+    
+    .input-area {
+        padding: 8px;
+    }
+    
+    #chat-msg {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+    
+    #send-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 0.9rem;
+    }
+    
+    .home-button {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .controls {
+        position: fixed;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(61, 31, 22, 0.95);
+        padding: 10px 15px;
+        border-radius: 20px;
+        flex-direction: column;
+        gap: 8px;
+        width: 95%;
+        max-width: 320px;
+        z-index: 100;
+    }
+    
+    .chapter-controls, .export-import-controls {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .controls button {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+        min-height: 40px;
+        min-width: 44px;
+    }
+    
+    #chapter-select {
+        min-width: 120px;
+        font-size: 0.8rem;
+        min-height: 40px;
+    }
+}
+
+/* Mobile Phones (360px - 479px) */
+@media (max-width: 479px) {
+    body {
+        padding: 10px;
+    }
+    
+    .scene {
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .book {
+        width: 98vw;
+        height: 320px;
+        border-width: 8px;
+        border-radius: 6px;
+    }
+    
+    .bookmark {
+        width: 25px;
+        height: 90px;
+        top: -25px;
+        left: 80px;
+    }
+    
+    .page {
+        padding: 20px 15px;
+        max-height: 100%;
+        overflow: hidden;
+    }
+    
+    textarea {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        overflow: hidden;
+        max-height: 100%;
+    }
+    
+    .page-number {
+        font-size: 0.6rem;
+    }
+    
+    .flip-corner {
+        width: 30px;
+        height: 30px;
+        font-size: 1.3rem;
+    }
+    
+    .smartphone {
+        width: 200px;
+        height: 400px;
+        border-width: 6px;
+        border-radius: 30px;
+    }
+    
+    .screen {
+        margin: 20px 6px 12px 6px;
+    }
+    
+    .status-bar {
+        font-size: 0.55rem;
+        padding: 3px 8px;
+    }
+    
+    .chat-header {
+        padding: 6px;
+    }
+    
+    .avatar {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+    }
+    
+    .header-info strong {
+        font-size: 0.7rem;
+    }
+    
+    .header-info span {
+        font-size: 0.55rem;
+    }
+    
+    #chat-messages {
+        padding: 6px;
+    }
+    
+    .bubble {
+        font-size: 0.7rem;
+        padding: 5px 8px;
+    }
+    
+    .bubble small {
+        font-size: 0.5rem;
+    }
+    
+    .input-area {
+        padding: 6px;
+    }
+    
+    #chat-msg {
+        padding: 6px 10px;
+        font-size: 0.75rem;
+    }
+    
+    #send-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 0.8rem;
+    }
+    
+    .home-button {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .controls {
+        padding: 8px 12px;
+        gap: 6px;
+        width: 98%;
+        max-width: 300px;
+    }
+    
+    .controls button {
+        padding: 5px 10px;
+        font-size: 0.7rem;
+        min-height: 36px;
+    }
+    
+    #chapter-select {
+        min-width: 100px;
+        font-size: 0.7rem;
+        min-height: 36px;
+    }
+}
+
+/* Small Mobile Phones (320px - 359px) */
+@media (max-width: 359px) {
+    .book {
+        height: 280px;
+        border-width: 6px;
+    }
+    
+    .page {
+        padding: 18px 12px;
+    }
+    
+    textarea {
+        font-size: 0.85rem;
+    }
+    
+    .smartphone {
+        width: 180px;
+        height: 360px;
+    }
+    
+    .controls {
+        padding: 6px 10px;
+        gap: 5px;
+    }
+    
+    .controls button {
+        padding: 4px 8px;
+        font-size: 0.65rem;
+        min-height: 32px;
+    }
+    
+    #chapter-select {
+        min-width: 90px;
+        font-size: 0.65rem;
+        min-height: 32px;
+    }
+}
+
+/* Landscape orientation adjustments */
+@media (max-width: 767px) and (orientation: landscape) {
+    .scene {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .book {
+        width: 60vw;
+        max-width: 500px;
+        height: 40vh;
+        max-height: 300px;
+    }
+    
+    .smartphone {
+        width: 180px;
+        height: 360px;
+        transform: scale(0.8);
+    }
+    
+    .controls {
+        position: fixed;
+        bottom: 5px;
+        flex-direction: row;
+        width: auto;
+        max-width: 90%;
+        padding: 6px 12px;
+    }
+}
+
+/* Ultra-wide displays */
+@media (min-width: 1400px) {
+    .scene {
+        padding: 60px;
+        gap: 80px;
+    }
+    
+    .book {
+        width: 1000px;
+        height: 650px;
+    }
+    
+    .smartphone {
+        width: 320px;
+        height: 640px;
+    }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+    .flip-corner {
+        width: 50px;
+        height: 50px;
+        font-size: 2rem;
+    }
+    
+    .controls button {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 10px 16px;
+    }
+    
+    #chapter-select {
+        min-height: 44px;
+        padding: 10px 12px;
+    }
+    
+    #send-btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+/* High DPI displays optimization */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .book {
+        border-width: 6px;
+    }
+    
+    .smartphone {
+        border-width: 4px;
+    }
+    
+    .page-number {
+        font-size: 0.6rem;
+    }
+}
+
+/* Dynamic viewport height support for mobile browsers */
+@supports (height: 100dvh) {
+    body {
+        height: 100dvh;
+    }
+    
+    .scene {
+        min-height: 100dvh;
+    }
+}
+
+/* Safe area support for notched phones */
+@supports (padding: max(0px)) {
+    .controls {
+        padding: max(8px, env(safe-area-inset-bottom)) 15px;
+        padding-bottom: max(8px, calc(env(safe-area-inset-bottom) + 8px));
+    }
+}
